@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in — ShopFlow</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="auth-page">
+    <a class="brand auth-brand" href="index.html"><span class="brand-mark">S</span> shopflow</a>
+    <main class="auth-card">
+        <span class="eyebrow">WELCOME BACK</span>
+        <h1>Good to see you.</h1>
+        <p>Log in to your business workspace.</p>
+        <form id="loginForm">
+            <label>Email address<input type="email" required value="demo@shopflow.ng"></label>
+            <label>Password<input type="password" required value="shopflowdemo"></label>
+            <button class="button button-dark button-large full-width">Log in <span>↗</span></button>
+        </form>
+        <button class="demo-login" id="demoLogin">Continue with demo account</button>
+        <small class="auth-note">Demo only — no real account or server authentication.</small>
+    </main>
+    <script>
+        document.querySelector("#loginForm").addEventListener("submit", (event) => {
+            event.preventDefault();
+            window.location.href = "dashboard.html";
+        });
+        document.querySelector("#demoLogin").addEventListener("click", () => {
+            window.location.href = "dashboard.html";
+        });
+    </script>
+</body>
+</html>
